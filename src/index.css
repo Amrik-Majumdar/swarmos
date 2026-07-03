@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-swarm-bg: #0a0a0f;
+  --color-swarm-card: rgba(255, 255, 255, 0.06);
+  --color-swarm-border: rgba(255, 255, 255, 0.1);
+  --color-swarm-accent: #6366f1;
+  --color-swarm-green: #22c55e;
+  --color-swarm-blue: #3b82f6;
+  --color-swarm-yellow: #eab308;
+  --color-swarm-red: #ef4444;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100dvh;
+  margin: 0;
+  background: var(--color-swarm-bg);
+  color: #f4f4f5;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.safe-bottom {
+  padding-bottom: max(5.5rem, env(safe-area-inset-bottom));
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 999px;
+}
