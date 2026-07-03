@@ -82,6 +82,12 @@ Private values should stay local:
 
 The repository includes `.env.example` only as a placeholder template.
 
+## Legal and Safety Notes
+
+- [Disclaimer](DISCLAIMER.md): this prototype is not validated for production, safety-critical, or autonomous operations.
+- [Privacy Notes](PRIVACY.md): do not publish private logs, tokens, service URLs, or real monitoring data.
+- [Security Policy](SECURITY.md): report authentication, route, notification-key, or configuration concerns privately.
+
 ## Limitations
 
 - This is a public development version, not a deployed production system.
